@@ -1,10 +1,9 @@
-# PupsinatorVPN
+# ShortPaws VPN — архив прежних сборок
 
-Клиент PupsinatorVPN для Android и Windows.
+Этот репозиторий сохранён для совместимости прежних установленных версий. Новые сборки здесь не публикуются.
 
-- [Android · APK ARM64](https://github.com/pupsinatorvpn/pupsinator-client-releases/releases/latest/download/PupsinatorVPN-Android-arm64.apk)
-- [Windows · EXE x64](https://github.com/pupsinatorvpn/pupsinator-client-releases/releases/latest/download/PupsinatorVPN-Windows-x64.exe)
+**Актуальные версии:** [Android и Windows](https://github.com/shortpawsvpn/shortpaws-vpn-releases) · [Личный кабинет ShortPaws](https://cabinet.shortpaws.ru).
 
-[Все версии и исходники](https://github.com/pupsinatorvpn/pupsinator-client-releases/releases) · [Сообщить об ошибке](https://github.com/pupsinatorvpn/pupsinator-client-releases/issues/new)
+Исторические установщики и их метаданные сохранены без изменений.
 
 Клиент основан на [OneXray](https://github.com/YuanDevTeam/OneXray).
